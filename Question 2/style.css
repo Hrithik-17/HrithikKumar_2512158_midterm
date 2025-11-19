@@ -1,0 +1,46 @@
+body{
+    margin: 0%;
+    padding: 0%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.nav{
+    width: 90%;
+    height: 60px;
+    background-color: black;
+    color: aliceblue;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 30px;
+}
+.name{
+    margin-left: 5px;
+}
+.detail{
+    display: flex;
+    flex-direction: row;
+    width: 40%;
+    justify-content: space-evenly;
+}
+a{
+    color: aliceblue;
+}
+#toggle{
+    display: none;
+}
+.close{
+    display: none;
+}
+#toggle:checked ~ .nav{
+    display: none;
+}
+#toggle:checked ~ .close{
+    display: none;
+}
+#toggle:checked ~ .open{
+    display: block;
+}
